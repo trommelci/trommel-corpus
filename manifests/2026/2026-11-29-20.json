@@ -1,0 +1,2200 @@
+{
+  "collectedOn": "2026-11-29",
+  "collector": {
+    "configSha256": "c99c85adc906a13c77aeb4292ced3964dcfa0c1c7ed7ea99b81fa70cb849899d",
+    "ref": "5729134b38c7c84a8dfc1c4cc14cd049349e1614"
+  },
+  "coverage": {
+    "Azure/azure-iot-sdk-python": {
+      "complete": 87,
+      "days": 87
+    },
+    "NatLabRockies/buildstockbatch": {
+      "complete": 87,
+      "days": 87
+    },
+    "Significant-Gravitas/AutoGPT": {
+      "complete": 87,
+      "days": 87
+    },
+    "TanStack/query": {
+      "complete": 87,
+      "days": 87
+    },
+    "babel/babel": {
+      "complete": 87,
+      "days": 87
+    },
+    "baserow/baserow": {
+      "complete": 87,
+      "days": 87
+    },
+    "colinhacks/zod": {
+      "complete": 87,
+      "days": 87
+    },
+    "electron/forge": {
+      "complete": 87,
+      "days": 87
+    },
+    "excalidraw/excalidraw": {
+      "complete": 87,
+      "days": 87
+    },
+    "facebook/lexical": {
+      "complete": 87,
+      "days": 87
+    },
+    "honojs/hono": {
+      "complete": 87,
+      "days": 87
+    },
+    "jborean93/ansibug": {
+      "complete": 87,
+      "days": 87
+    },
+    "mariadb-corporation/mariadb-connector-nodejs": {
+      "complete": 87,
+      "days": 87
+    },
+    "meshery/meshery": {
+      "complete": 87,
+      "days": 87
+    },
+    "mozilla-conduit/review": {
+      "complete": 87,
+      "days": 87
+    },
+    "prettier/prettier": {
+      "complete": 87,
+      "days": 87
+    },
+    "sveltejs/svelte": {
+      "complete": 87,
+      "days": 87
+    },
+    "toss/es-toolkit": {
+      "complete": 87,
+      "days": 87
+    },
+    "trpc/trpc": {
+      "complete": 87,
+      "days": 87
+    },
+    "typescript-eslint/typescript-eslint": {
+      "complete": 87,
+      "days": 87
+    },
+    "unjs/h3": {
+      "complete": 87,
+      "days": 87
+    },
+    "visgl/luma.gl": {
+      "complete": 87,
+      "days": 87
+    },
+    "vitejs/vite": {
+      "complete": 87,
+      "days": 87
+    },
+    "vuejs/core": {
+      "complete": 87,
+      "days": 87
+    },
+    "vueuse/vueuse": {
+      "complete": 87,
+      "days": 87
+    }
+  },
+  "files": [
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15246591879.zip",
+      "sha256": "b5a240fee9ae15a9caca56abea9ad6287555451d804d38c7a9edcbecc0eb67a4"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15247038637.zip",
+      "sha256": "a4865e3d29142d697b90d42860dc21573f276824cc8236c606898b973abc8db9"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15247984274.zip",
+      "sha256": "924917e570777a1e2f6325eb0fa39fedd95a1ac7d4d9a8cc417ddcc2d8dd0cc9"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15248190781.zip",
+      "sha256": "31f0b737e431b071d1c3ecc1ee444ea9ed1a06c6022e7c4ed5695583c7e06134"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15248592660.zip",
+      "sha256": "ddf9cf2b73b1944dd0c42ead7ee00d227bbbf0cfb11c40bb960b20a6ef1e0ea8"
+    },
+    {
+      "bytes": 3765,
+      "path": "artifacts/meshery__meshery/15249441088.zip",
+      "sha256": "51fd6522e0715ad0e9518a44fa24b2b8fafa52d5ed127cdac0dffd051c2b9af6"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15250409946.zip",
+      "sha256": "a8594848cf903f96d6c954c95a7966afe150aa6f61e13f9916b66bab848f3c08"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15250663494.zip",
+      "sha256": "9a81c2f4d6dc3af5428901cdf3f01a9fb16680bb081d77e874e69095b6d79396"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15250677703.zip",
+      "sha256": "b9558fb4e3b9beb70381208cf2ef7b7a3695d72b6e0e1491489a128fbf07cd50"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15250785564.zip",
+      "sha256": "8d7504296bbe206d39b943522c0afe3c498b10323d49827c39b018fc54ca76be"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15251029021.zip",
+      "sha256": "8e625e25e0442a325b9207a9c1f12d045730a0153c3fcd6879c4460dbfef9c30"
+    },
+    {
+      "bytes": 2877,
+      "path": "artifacts/meshery__meshery/15251887627.zip",
+      "sha256": "4c330c2d68031bb698997b0a63a20ebf0ced10118a71dd598b96041c9ccd74de"
+    },
+    {
+      "bytes": 2880,
+      "path": "artifacts/meshery__meshery/15252742421.zip",
+      "sha256": "f98f4267e8cc5d6d51dba336a5f70b80451b883c4ba35e3f3d0a13f6532e876d"
+    },
+    {
+      "bytes": 2880,
+      "path": "artifacts/meshery__meshery/15253029123.zip",
+      "sha256": "6fb403a27708f1a3ad08d55cdd4792f96de0fa3dd0f07055a67c285df618e7f1"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15253599050.zip",
+      "sha256": "cc4a12a0997add4dbe7fb1b27bb38f63658eff3700be992ac20aec8e7cca13f6"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15253725615.zip",
+      "sha256": "85e746783034be293e2d00bab60cb69dcba8d5f096dbd8296ff0f57e7f841a5c"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15253853723.zip",
+      "sha256": "944c5b6da7365639c9509d0ed3e52e5ed7d770d1128b319f335731b351b22cd6"
+    },
+    {
+      "bytes": 2877,
+      "path": "artifacts/meshery__meshery/15254221102.zip",
+      "sha256": "ca7db491cdf39800a2e474a22f5240d4087050be877157599e140995cfa5cdc9"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15254261508.zip",
+      "sha256": "a81ac4d49db2d8b5005d99c01f7f277fcbd9f1db95a44878466ba0dee14fb7a6"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15254386467.zip",
+      "sha256": "b632cc7139715743bd09575964874d3317b79dfccd81994ea464789893db9121"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15254612465.zip",
+      "sha256": "3b6a8d7abe6d1c8c57093b79ef8e8f5e81d820a082a644956e7725098f0caf37"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15255282992.zip",
+      "sha256": "c2383c3bbcb9d08ef4b3efa261b50e382daf2faa3e049817e6eed2f57d629693"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15256217536.zip",
+      "sha256": "7ee43e63368a55bc78def3bc7f31c8ebe0afabb4577f56468c56199bf1d153da"
+    },
+    {
+      "bytes": 2880,
+      "path": "artifacts/meshery__meshery/15259526299.zip",
+      "sha256": "9e57dffb3bd3874f892847c5a5101b4f6db9a12ecadb0375a00d56046c701ad9"
+    },
+    {
+      "bytes": 2880,
+      "path": "artifacts/meshery__meshery/15260929513.zip",
+      "sha256": "c089c21a8bfae8c68d35ed6fa5a4bf2e8bdb4514cee9d8001455d82bc69775d0"
+    },
+    {
+      "bytes": 2881,
+      "path": "artifacts/meshery__meshery/15261604131.zip",
+      "sha256": "c0e73ea919532dbf3b77a08b98d9924f6b7d00d53ab288e4d2c96e10fa690999"
+    },
+    {
+      "bytes": 2881,
+      "path": "artifacts/meshery__meshery/15262337650.zip",
+      "sha256": "c6ff50cf854710f32720f126a2d2f2416d4d7514acc5ac939b6c557786a06478"
+    },
+    {
+      "bytes": 2880,
+      "path": "artifacts/meshery__meshery/15262540452.zip",
+      "sha256": "7448f36363484a0221359c055c5a0e95d0b2363834bceb2a415cc47ac518c32e"
+    },
+    {
+      "bytes": 2881,
+      "path": "artifacts/meshery__meshery/15262631314.zip",
+      "sha256": "516c9700f5aba55990f9451a762f250650e39c5eb67f922eac7060b25926fef4"
+    },
+    {
+      "bytes": 2880,
+      "path": "artifacts/meshery__meshery/15262769422.zip",
+      "sha256": "812509677060f97e090ba5894febd487fe601c55ee5cd1de8a4a452ea20346d4"
+    },
+    {
+      "bytes": 2881,
+      "path": "artifacts/meshery__meshery/15262839876.zip",
+      "sha256": "b96b1fe0a698ba57a2aaa94ceb6b97eb541502ffce9af537da12e32da8b34bad"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15263127484.zip",
+      "sha256": "a5c228597140edda7a1fa33dda1b10d6d563b6d934013dff0f71201799c4b884"
+    },
+    {
+      "bytes": 2881,
+      "path": "artifacts/meshery__meshery/15263403039.zip",
+      "sha256": "92fa6326e80dc67314cbd7b89c862c3702d765d37d9efdcf75a116bf210007f1"
+    },
+    {
+      "bytes": 2880,
+      "path": "artifacts/meshery__meshery/15263561301.zip",
+      "sha256": "7f4b0e61c634c0235ce8efc8fe3954a72d4c7c7eb6d3c5cafd30bfd31d60c13d"
+    },
+    {
+      "bytes": 2881,
+      "path": "artifacts/meshery__meshery/15263706935.zip",
+      "sha256": "042be04c96aea3c67bab8f39da7b7579bc699bc276dc418b00000d6b69cd1396"
+    },
+    {
+      "bytes": 2880,
+      "path": "artifacts/meshery__meshery/15264085462.zip",
+      "sha256": "7332fd5fd41fe05b3e5f20b28beeb22cb166a31f52ce11c8fafecbc9df3c7340"
+    },
+    {
+      "bytes": 3766,
+      "path": "artifacts/meshery__meshery/15264087827.zip",
+      "sha256": "9fed92de07d91a233a9101ebfd223dce098d0a38a447c7a7d8234e4e683992f2"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15264146374.zip",
+      "sha256": "266cc1243be4371fa3bcdce79ecec110dbcf8df2ffb7184edec28ddfc3ef31bf"
+    },
+    {
+      "bytes": 2880,
+      "path": "artifacts/meshery__meshery/15264415326.zip",
+      "sha256": "db598285e46555fbafd74669bb13b2e802b42e44aedbb03a10e21e445f27758e"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15264808805.zip",
+      "sha256": "065972052967b7ec3a868da2c77e1ec1e2c02aa1923e6d714854e362e362ce99"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15265464907.zip",
+      "sha256": "12091220ee28989a68b9b38061eccab66889b8885672c1dc97baec05f30e529e"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15265569999.zip",
+      "sha256": "70097cd80b849d8cc43738797751cf330ba69f49c2098031f2855162a89f007c"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15266098444.zip",
+      "sha256": "ac45affeb026ad6cd58848cd0f49ffef126ddb7d23b27417a4be57c1e8037dcb"
+    },
+    {
+      "bytes": 2877,
+      "path": "artifacts/meshery__meshery/15267387962.zip",
+      "sha256": "9efbf506d1dea20c46a615e6cc20ef638e8bcb9e78b2580ae4a269713e961a56"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15267572864.zip",
+      "sha256": "621da29a22f33a68c2e45bc2d625a33f25bcbbb119fac7815b1c7a96d7a2659c"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15267674877.zip",
+      "sha256": "abf60df59d31d5e92ea8acfe0e71644a652eeb44311f32ed3250d20bdcde0ea2"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15267723610.zip",
+      "sha256": "c5d6b436aec4bce2d59395f90fab6ded3eb6a5ee6490df71dbc6fc29f92ad37a"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15268456403.zip",
+      "sha256": "91b57a6f8420e044c4dc7c710d1fde97c6c8ffd4454620f25606c7b9b79791fa"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15268521076.zip",
+      "sha256": "dfd10a30bb0e8a0acb0ade3bebec375cb7409c6ebdd348b71ad2875e66d584c0"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15268571257.zip",
+      "sha256": "506590af8dce71c95a7d5abb1bf7e1e4912566b76cbaca2ce7608b5647c96b7a"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15268716113.zip",
+      "sha256": "73381d91d2e0ac584deb54a266418ab312c69934ecb28fa8fc616e0ee180e008"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15268749020.zip",
+      "sha256": "a8fe2851e6228bcaa847c64332e994e1241cb5e3dd2d67d34772f75ae70445f8"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15269266438.zip",
+      "sha256": "b2f128617622feed67ed64efb750e8e687029215e5aceb9229811f30b632892e"
+    },
+    {
+      "bytes": 2876,
+      "path": "artifacts/meshery__meshery/15269820975.zip",
+      "sha256": "cb15395b88153de5853c90fd7837f8abebbe23454ff44f8fd65b6135377fa942"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15269919202.zip",
+      "sha256": "fcc7dee9aac15f959b0f4898ac3095674d043fe3f483ec95549f64d265d0f713"
+    },
+    {
+      "bytes": 3765,
+      "path": "artifacts/meshery__meshery/15269945372.zip",
+      "sha256": "cbd4846868c2b58c8645e1bd259be827f4c5ebda1202f0dc042eff3976d0fc9c"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15270098905.zip",
+      "sha256": "2e2a92782cc03296b77f06162b224eb2319906002d6356ebddf47448a5d4bee2"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15270835781.zip",
+      "sha256": "0d3d6a606094796658a068181ee000e636693e3a15b7599ca42924b7df4193d1"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15270854485.zip",
+      "sha256": "8babc0212bc03e738c5c3a741042b2fe3075263b1d0f42c3f0faf3a9527fe3cc"
+    },
+    {
+      "bytes": 2877,
+      "path": "artifacts/meshery__meshery/15271245611.zip",
+      "sha256": "a8b9315941b109c593a9dfce941a5c19a08a593f65b3f82fd65b21c8f003b774"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15271498926.zip",
+      "sha256": "b2eeb29c2b41cc2fc5c2daf8db276b525eb76be69597a6b876dbd2abd950f272"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15271860011.zip",
+      "sha256": "b95c3fd6fad6f20a3ca7adb52bf6ad8b84bafa32ee378383d39d3de565621702"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15271923738.zip",
+      "sha256": "717147f31fb92fdafad167e9f1409a54e4466b8096d1f854ca9451b0a2b4d0ad"
+    },
+    {
+      "bytes": 2880,
+      "path": "artifacts/meshery__meshery/15272732122.zip",
+      "sha256": "adb434bab344a07eca2a30e96f7d8c8ebfb1f61168c94c75f6d70c2a05d5d708"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15272881550.zip",
+      "sha256": "c3daee2cfa7ec6a913440a02473955d3c671134cd79fcc3d59de1edcc76b9ab8"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15272995134.zip",
+      "sha256": "23d8e894d9912b69bfa514f5a2613c18c0f984215bb96d0bc02ab9ec419ee317"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15273440665.zip",
+      "sha256": "85cffd04ad9359784db510bab17d314f2df2b2d149ff85cae71c4bff597bbf95"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15273443712.zip",
+      "sha256": "5c384442f2d5b454e9b4f399761ed2e138003f7baadbba9d2077e9871a435735"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15273461598.zip",
+      "sha256": "728361f5ef52a6759daf28a7ab9d06ad00f07d0653a7b47d25c9737d03bb378b"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15273481747.zip",
+      "sha256": "841672e2a3f7fd906710181bc2794e9256b5e1c8925afb8149fe5dd11b8dd3ad"
+    },
+    {
+      "bytes": 3764,
+      "path": "artifacts/meshery__meshery/15273901039.zip",
+      "sha256": "86203dcfe5c37689542e087f9d8bfdc579f907eedbfa1715186031fe37bf421c"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15274761268.zip",
+      "sha256": "19847ae9f3e76ca1360877072fea8f7f6cb6ba56562203401ae0151a96e7b1ed"
+    },
+    {
+      "bytes": 2880,
+      "path": "artifacts/meshery__meshery/15274891907.zip",
+      "sha256": "dd142e9cfed1579326ce045760589e1bbafe46f517ac6eb40c8cf515a88230dc"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15275456900.zip",
+      "sha256": "64e224a02f8a03d4233e40127f11562fda8c51b91e0e2331b7112a9c9061de64"
+    },
+    {
+      "bytes": 2877,
+      "path": "artifacts/meshery__meshery/15276369959.zip",
+      "sha256": "0ea66fbc561cd48ddd3a395d3657546ae7003b14a5aa650ffce5e78b727adf66"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15276734574.zip",
+      "sha256": "75ce7719aff9a6b296785d1f0fe05f9018f4013bd2a3378df3bb978a03856206"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15277067675.zip",
+      "sha256": "353bd4002e5f314b32d057d202338880860b2505d272d593fcfdab39bb5caffa"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15277414069.zip",
+      "sha256": "dc1b0c6999445f8c7c9e254d4c7fffe98c3c5baacab619551ee5044021332f74"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15279582388.zip",
+      "sha256": "8d1f185c955c496674cc3f6ac759cad745c35661e4dc89cdc1e28980039cb368"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15279689154.zip",
+      "sha256": "3bc20ca3dabea483443078dbf6d3d73c992e82fc41e09e76448640fc5d770645"
+    },
+    {
+      "bytes": 2879,
+      "path": "artifacts/meshery__meshery/15282104717.zip",
+      "sha256": "526dc5fe37cf225cba80bbbfa9d065ae933ea47c49af9879bfa713c86179a789"
+    },
+    {
+      "bytes": 2878,
+      "path": "artifacts/meshery__meshery/15283683141.zip",
+      "sha256": "2f8d8eb36c1366851f30f64970bf5c6d8d97a30322ab98e598f982932b07653e"
+    },
+    {
+      "bytes": 3743,
+      "path": "artifacts/meshery__meshery/15284658751.zip",
+      "sha256": "f6fd8fc7c1ba4a504a9bade9f51122f0efc1c65495038dc71e63dacc2342a553"
+    },
+    {
+      "bytes": 3743,
+      "path": "artifacts/meshery__meshery/15286196269.zip",
+      "sha256": "234aec6cdec694bbbc0b1caf5d5bccac5ce1d065a2b04bb0f79863c3dfbfe69b"
+    },
+    {
+      "bytes": 3766,
+      "path": "artifacts/meshery__meshery/15286771571.zip",
+      "sha256": "826c6022a32b0f5a4c17c28bb3623bd178c755cf27333fa0b89c313f10d7c71b"
+    },
+    {
+      "bytes": 2881,
+      "path": "artifacts/meshery__meshery/15287228598.zip",
+      "sha256": "857a8c677b993a0202ddba1e09811fc20950f6941d6b6230ed9aa39d6ff20d52"
+    },
+    {
+      "bytes": 467355,
+      "path": "raw/Significant-Gravitas__AutoGPT/artifacts.ndjson",
+      "sha256": "aea1ea93742aa0f8b8f3c90468a5a5c0c27c5ea4ec99b7f2ea481cce25f8485a"
+    },
+    {
+      "bytes": 3601213,
+      "path": "raw/Significant-Gravitas__AutoGPT/check-runs.ndjson",
+      "sha256": "632d6db24c1a1ba98af1dbd9626d638dc1893f1b23a14277f33199e4e5060025"
+    },
+    {
+      "bytes": 3247240,
+      "path": "raw/Significant-Gravitas__AutoGPT/jobs.ndjson",
+      "sha256": "c7cf98f9a03bb9dd797c4864bd2e9003460056ca0a016e01156dcbfc53422a65"
+    },
+    {
+      "bytes": 2061930,
+      "path": "raw/Significant-Gravitas__AutoGPT/runs.ndjson",
+      "sha256": "3e608a6458c3b9be2cba2c6a808b57d2b6560c4c2d429d1d51c0ba1c05a2a8c5"
+    },
+    {
+      "bytes": 150014,
+      "path": "raw/TanStack__query/check-runs.ndjson",
+      "sha256": "cbe2b3bb524542804b1c48163fe43b2da80f43de205ef0d9b2c992bdd82334f3"
+    },
+    {
+      "bytes": 102436,
+      "path": "raw/TanStack__query/jobs.ndjson",
+      "sha256": "f56d9e75ea31ecc8afba0e872a6202c9fb0951fd6a64dcc376af459673ee9610"
+    },
+    {
+      "bytes": 196917,
+      "path": "raw/TanStack__query/runs.ndjson",
+      "sha256": "738024b007da69c4fda9424a38e377927ba3140796f612ad55d21d85a9838592"
+    },
+    {
+      "bytes": 491391,
+      "path": "raw/babel__babel/artifacts.ndjson",
+      "sha256": "9e34b07bd7203341e39ccffdc63bfb6adf909e6a901be371ea80e71fbfdf53ac"
+    },
+    {
+      "bytes": 12070874,
+      "path": "raw/babel__babel/check-runs.ndjson",
+      "sha256": "d0802f4afc84f6093665f20142e02c188a33a38a3ed5b047865c62bf47f38601"
+    },
+    {
+      "bytes": 8852144,
+      "path": "raw/babel__babel/jobs.ndjson",
+      "sha256": "458fd24291f43ee6bee1f04fef650b62dcff6215c832b57b7b7f9dcf67fd7926"
+    },
+    {
+      "bytes": 1401003,
+      "path": "raw/babel__babel/runs.ndjson",
+      "sha256": "417aa82dab7cf5ec0a004c5f555d31c80dac56049fb2526fda963eef693ad360"
+    },
+    {
+      "bytes": 28242,
+      "path": "raw/baserow__baserow/artifacts.ndjson",
+      "sha256": "2e3459bf6874e1c7cb234badb3714782bb15a37b82781a45723ded5c0af11370"
+    },
+    {
+      "bytes": 343637,
+      "path": "raw/baserow__baserow/check-runs.ndjson",
+      "sha256": "2fe9aa3cb887fd91d8c22496520aba851915a322d9251865bf2327395ab975ac"
+    },
+    {
+      "bytes": 208779,
+      "path": "raw/baserow__baserow/jobs.ndjson",
+      "sha256": "9c1c568a3f3f3cc9cc58b9d9b96aff2151c838a2e381953b1d757491e24540d2"
+    },
+    {
+      "bytes": 26289,
+      "path": "raw/baserow__baserow/runs.ndjson",
+      "sha256": "a8ae8e9339d3be900a4cc674b1f584d0a7965820b2af4456bf18b14dc1c2e26d"
+    },
+    {
+      "bytes": 15222,
+      "path": "raw/excalidraw__excalidraw/check-runs.ndjson",
+      "sha256": "9edf4830617e7e6954c76745dbc700fa6eaf43303f9158632c983a94a1cffccb"
+    },
+    {
+      "bytes": 2068,
+      "path": "raw/excalidraw__excalidraw/jobs.ndjson",
+      "sha256": "184a7365debf29a27ad27278c3e57eea0535e7fcb41ae745888ec078e1b1e3cf"
+    },
+    {
+      "bytes": 35144,
+      "path": "raw/excalidraw__excalidraw/runs.ndjson",
+      "sha256": "dccbe54630e713815034232052170cafaa7493812b61d7bcd0f64d03ab9537fd"
+    },
+    {
+      "bytes": 342976,
+      "path": "raw/facebook__lexical/check-runs.ndjson",
+      "sha256": "04f18bddb2e19d09a5beb4e970e18d65bb3b133ae98074e732e181179b6dda31"
+    },
+    {
+      "bytes": 261640,
+      "path": "raw/facebook__lexical/jobs.ndjson",
+      "sha256": "437241f1ad2522edc64276b5ffebb2a58bdbfbfa70826c7f800f9eb62699cc48"
+    },
+    {
+      "bytes": 295397,
+      "path": "raw/facebook__lexical/runs.ndjson",
+      "sha256": "686af286a7bb006073898307b085e31b9dfca3488006d8ee06e5f68a1a364133"
+    },
+    {
+      "bytes": 1480,
+      "path": "raw/mariadb-corporation__mariadb-connector-nodejs/artifacts.ndjson",
+      "sha256": "7442f1ae6caa39fe6bc3d9dec73faccfdbe053836c4a23c0041d0cad9c3101a4"
+    },
+    {
+      "bytes": 114006,
+      "path": "raw/mariadb-corporation__mariadb-connector-nodejs/check-runs.ndjson",
+      "sha256": "9543b6db609b2b5fce7fda72cbaeb7acea6fd16a1a3a66ecaaad10e947033b86"
+    },
+    {
+      "bytes": 112588,
+      "path": "raw/mariadb-corporation__mariadb-connector-nodejs/jobs.ndjson",
+      "sha256": "869664a34d114ed9ac23c8500bb8544bc1ba5231489d88e0cab1d1b09f1f73bb"
+    },
+    {
+      "bytes": 29374,
+      "path": "raw/mariadb-corporation__mariadb-connector-nodejs/runs.ndjson",
+      "sha256": "4191f9f5e0c26d90c5c5650ebbb3da75ba3eddf695f698a7d9bb114254151225"
+    },
+    {
+      "bytes": 245986,
+      "path": "raw/meshery__meshery/artifacts.ndjson",
+      "sha256": "5f492b413b3a056545aa3cdcab3ce77095060c3df95dbc669eab6ac34a3ba6f3"
+    },
+    {
+      "bytes": 810176,
+      "path": "raw/meshery__meshery/check-runs.ndjson",
+      "sha256": "2a9290f1b57f597ccd3cf15faa37e988b6fe8bf459f5acba5d4ae3d5695c9695"
+    },
+    {
+      "bytes": 700710,
+      "path": "raw/meshery__meshery/jobs.ndjson",
+      "sha256": "682932b713611c49ce012d85ac9a67bdfcc95cc960428639bb971f80a6984223"
+    },
+    {
+      "bytes": 1119542,
+      "path": "raw/meshery__meshery/runs.ndjson",
+      "sha256": "406edec256837eacc0dc14f3a49c0a99f4e7ed22c7cd9997929862c3b44e1d46"
+    },
+    {
+      "bytes": 1395,
+      "path": "raw/prettier__prettier/artifacts.ndjson",
+      "sha256": "ebe7d85bec2d250aacdcbd31b45559036a8e5c74f30fab7262011e86951e4281"
+    },
+    {
+      "bytes": 146836,
+      "path": "raw/prettier__prettier/check-runs.ndjson",
+      "sha256": "353e8e7f037398cf140370376ca1459308c57ded61ff03a83e8b0b3e4afaa753"
+    },
+    {
+      "bytes": 137408,
+      "path": "raw/prettier__prettier/jobs.ndjson",
+      "sha256": "bb01cea6f47659c76fcbd78ada1e9ab38756b8b38a4dc557c96fead1c7e0de95"
+    },
+    {
+      "bytes": 293734,
+      "path": "raw/prettier__prettier/runs.ndjson",
+      "sha256": "55ddd61222473b74c59dcc86643635b89e225cfd3a02165622d2a4340d3984ba"
+    },
+    {
+      "bytes": 223577,
+      "path": "raw/sveltejs__svelte/check-runs.ndjson",
+      "sha256": "3f4ba820c4ab773dec52e19be718d3852c4a5c30fce9d94b2647dcac391a72d4"
+    },
+    {
+      "bytes": 173098,
+      "path": "raw/sveltejs__svelte/jobs.ndjson",
+      "sha256": "f34019deff20eabe8b81eec329702b5cd30d9fc0b801ab8f1917f78f4958fe11"
+    },
+    {
+      "bytes": 207229,
+      "path": "raw/sveltejs__svelte/runs.ndjson",
+      "sha256": "4557057febefab07c25605af1931074f8f2dee8fcfb89963d7a8009307bf2070"
+    },
+    {
+      "bytes": 3595281,
+      "path": "raw/trpc__trpc/check-runs.ndjson",
+      "sha256": "2856386df9be7ceb485cda4dc296c5134d905fe4535152ae5455465ff9ce5f50"
+    },
+    {
+      "bytes": 2447089,
+      "path": "raw/trpc__trpc/jobs.ndjson",
+      "sha256": "c2123142f56a156456108dd8f30ad5d780678af13dc3fadb23c6f4b47a766686"
+    },
+    {
+      "bytes": 1118923,
+      "path": "raw/trpc__trpc/runs.ndjson",
+      "sha256": "fee4339068748b0b9ac13914e806cb430257b42f6271ad895b85cb48099c58f1"
+    },
+    {
+      "bytes": 392120,
+      "path": "raw/typescript-eslint__typescript-eslint/check-runs.ndjson",
+      "sha256": "af939ee2cc0dd9c4de271f87a649bfc656151997f22a96aba7ee1647fe615e3a"
+    },
+    {
+      "bytes": 290495,
+      "path": "raw/typescript-eslint__typescript-eslint/jobs.ndjson",
+      "sha256": "badf47a8b9112fcbf7334edd03c4d7994bdb73d4c1e50fc5e1ee6d9bf4d160ad"
+    },
+    {
+      "bytes": 54181,
+      "path": "raw/typescript-eslint__typescript-eslint/runs.ndjson",
+      "sha256": "47a1877d3fa3552790a65ef868109bbcf6f51970396ce19f0a3dc650630e3337"
+    },
+    {
+      "bytes": 44761,
+      "path": "raw/unjs__h3/runs.ndjson",
+      "sha256": "44cbd1ee3218af4f9d70f18a14cdf957f875c42db793b2750d65eb4fb0427063"
+    },
+    {
+      "bytes": 961725,
+      "path": "raw/visgl__luma.gl/artifacts.ndjson",
+      "sha256": "3a9e4c81192d4a3738eec12be09a174fcd5ba4e3df83eeb30db9acdd82bbd74b"
+    },
+    {
+      "bytes": 11597529,
+      "path": "raw/visgl__luma.gl/check-runs.ndjson",
+      "sha256": "bc8233165401456bb27296219e67e8503b57d0e1343a8f56f4a8476c739c7b1e"
+    },
+    {
+      "bytes": 13444659,
+      "path": "raw/visgl__luma.gl/jobs.ndjson",
+      "sha256": "38d31f92ee049193bc3c83a0a88f2313b9d571dcf94d1809d980ab2e63efd2e3"
+    },
+    {
+      "bytes": 4108404,
+      "path": "raw/visgl__luma.gl/runs.ndjson",
+      "sha256": "f7d3b1b1e929289708aebd7a93c467e1fd2dfafd593b14f4a8ddf04b345ab319"
+    },
+    {
+      "bytes": 121792,
+      "path": "raw/vitejs__vite/check-runs.ndjson",
+      "sha256": "f74784fdbc1b9240800a0faa633e2a983023375319726fd9a4c724e2ebf8e4a4"
+    },
+    {
+      "bytes": 148025,
+      "path": "raw/vitejs__vite/jobs.ndjson",
+      "sha256": "9bb8431af4dc2a919190cf9cb4ba3caa0657d3815c5a42d55d00581de1a2135f"
+    },
+    {
+      "bytes": 58015,
+      "path": "raw/vitejs__vite/runs.ndjson",
+      "sha256": "e3e0416deedc7a6adc4c32c86a8f6005a119f97c9b50d2351247556c9260a30d"
+    },
+    {
+      "bytes": 142642,
+      "path": "raw/vuejs__core/check-runs.ndjson",
+      "sha256": "44731a8a2f0288114493e3b31d19cf35a35d4cca3b08f363603f7485518fcb33"
+    },
+    {
+      "bytes": 113259,
+      "path": "raw/vuejs__core/jobs.ndjson",
+      "sha256": "2e05cdc67d30a34019e736d60631bf2aeb9635b1ad0de20c9c93fbf76ca9a517"
+    },
+    {
+      "bytes": 157646,
+      "path": "raw/vuejs__core/runs.ndjson",
+      "sha256": "edf858706b8e3f0741b19cff719c4edec1ddee4b518e56383ab5de4e34c88afc"
+    },
+    {
+      "bytes": 23745,
+      "path": "raw/vueuse__vueuse/runs.ndjson",
+      "sha256": "ad3ea76c716ef787708531023c5a2e82f9f7eafdce608ab02f1da19faec64b9d"
+    }
+  ],
+  "items": [
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "vuejs/core",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "colinhacks/zod",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "honojs/hono",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "vitejs/vite",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "TanStack/query",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "trpc/trpc",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "toss/es-toolkit",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "sveltejs/svelte",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "unjs/h3",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "typescript-eslint/typescript-eslint",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 2,
+        "checkRuns": 10,
+        "inProgress": 0,
+        "jobs": 10,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 2
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "facebook/lexical",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "excalidraw/excalidraw",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "vueuse/vueuse",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "prettier/prettier",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "babel/babel",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "baserow/baserow",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "Azure/azure-iot-sdk-python",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "electron/forge",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "visgl/luma.gl",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "Significant-Gravitas/AutoGPT",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "mariadb-corporation/mariadb-connector-nodejs",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "meshery/meshery",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "mozilla-conduit/review",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "NatLabRockies/buildstockbatch",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-26",
+      "kind": "backfill",
+      "repo": "jborean93/ansibug",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 1,
+        "checkRuns": 5,
+        "inProgress": 0,
+        "jobs": 5,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 1
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "vuejs/core",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "colinhacks/zod",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "honojs/hono",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "vitejs/vite",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "TanStack/query",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "trpc/trpc",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "toss/es-toolkit",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 1,
+        "checkRuns": 9,
+        "inProgress": 0,
+        "jobs": 9,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 1
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "sveltejs/svelte",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "unjs/h3",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "typescript-eslint/typescript-eslint",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 1,
+        "checkRuns": 5,
+        "inProgress": 0,
+        "jobs": 5,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 1
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "facebook/lexical",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "excalidraw/excalidraw",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "vueuse/vueuse",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "prettier/prettier",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "babel/babel",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "baserow/baserow",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "Azure/azure-iot-sdk-python",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "electron/forge",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "visgl/luma.gl",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "Significant-Gravitas/AutoGPT",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "mariadb-corporation/mariadb-connector-nodejs",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "meshery/meshery",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "mozilla-conduit/review",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "NatLabRockies/buildstockbatch",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-27",
+      "kind": "recent",
+      "repo": "jborean93/ansibug",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 12,
+        "checkRuns": 39,
+        "inProgress": 0,
+        "jobs": 39,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 12
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "vuejs/core",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "colinhacks/zod",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "honojs/hono",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 5,
+        "checkRuns": 40,
+        "inProgress": 0,
+        "jobs": 50,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 4
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "vitejs/vite",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 16,
+        "checkRuns": 45,
+        "inProgress": 0,
+        "jobs": 45,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 16
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "TanStack/query",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 94,
+        "checkRuns": 1050,
+        "inProgress": 0,
+        "jobs": 1050,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 94
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "trpc/trpc",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "toss/es-toolkit",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 16,
+        "checkRuns": 63,
+        "inProgress": 0,
+        "jobs": 63,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 11
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "sveltejs/svelte",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 4,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 4
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "unjs/h3",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 4,
+        "checkRuns": 124,
+        "inProgress": 0,
+        "jobs": 124,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 4
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "typescript-eslint/typescript-eslint",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 19,
+        "checkRuns": 90,
+        "inProgress": 0,
+        "jobs": 90,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 19
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "facebook/lexical",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 1,
+        "checkRuns": 1,
+        "inProgress": 0,
+        "jobs": 1,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 1
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "excalidraw/excalidraw",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 2,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 2
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "vueuse/vueuse",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 2,
+        "attempts": 24,
+        "checkRuns": 48,
+        "inProgress": 0,
+        "jobs": 48,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 24
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "prettier/prettier",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 708,
+        "attempts": 113,
+        "checkRuns": 3362,
+        "inProgress": 0,
+        "jobs": 3362,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 113
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "babel/babel",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 40,
+        "attempts": 2,
+        "checkRuns": 96,
+        "inProgress": 0,
+        "jobs": 96,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 2
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "baserow/baserow",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "Azure/azure-iot-sdk-python",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "electron/forge",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 66,
+        "attempts": 19,
+        "checkRuns": 218,
+        "inProgress": 0,
+        "jobs": 218,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 19
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "visgl/luma.gl",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 620,
+        "attempts": 124,
+        "checkRuns": 1113,
+        "inProgress": 0,
+        "jobs": 1113,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 124
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "Significant-Gravitas/AutoGPT",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 2,
+        "attempts": 2,
+        "checkRuns": 36,
+        "inProgress": 0,
+        "jobs": 36,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 2
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "mariadb-corporation/mariadb-connector-nodejs",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 351,
+        "attempts": 86,
+        "checkRuns": 258,
+        "inProgress": 0,
+        "jobs": 258,
+        "mirrorSkipped": 0,
+        "mirrored": 86,
+        "mirroredBytes": 253742,
+        "missingWorkflows": [],
+        "runs": 86
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "meshery/meshery",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "mozilla-conduit/review",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "NatLabRockies/buildstockbatch",
+      "status": "complete"
+    },
+    {
+      "counts": {
+        "artifacts": 0,
+        "attempts": 0,
+        "checkRuns": 0,
+        "inProgress": 0,
+        "jobs": 0,
+        "mirrorSkipped": 0,
+        "mirrored": 0,
+        "mirroredBytes": 0,
+        "missingWorkflows": [],
+        "runs": 0
+      },
+      "day": "2026-11-28",
+      "kind": "recent",
+      "repo": "jborean93/ansibug",
+      "status": "complete"
+    }
+  ],
+  "options": {
+    "horizonDays": 89,
+    "maxMirrorBytes": 1572864000,
+    "recentDays": 2,
+    "repoShare": 1000
+  },
+  "pending": 0,
+  "requests": 2813,
+  "requestsByRepo": {
+    "Azure/azure-iot-sdk-python": 3,
+    "NatLabRockies/buildstockbatch": 3,
+    "Significant-Gravitas/AutoGPT": 376,
+    "TanStack/query": 51,
+    "babel/babel": 343,
+    "baserow/baserow": 10,
+    "colinhacks/zod": 3,
+    "electron/forge": 3,
+    "excalidraw/excalidraw": 6,
+    "facebook/lexical": 69,
+    "honojs/hono": 3,
+    "jborean93/ansibug": 3,
+    "mariadb-corporation/mariadb-connector-nodejs": 9,
+    "meshery/meshery": 350,
+    "mozilla-conduit/review": 3,
+    "prettier/prettier": 78,
+    "sveltejs/svelte": 49,
+    "toss/es-toolkit": 3,
+    "trpc/trpc": 286,
+    "typescript-eslint/typescript-eslint": 15,
+    "unjs/h3": 15,
+    "visgl/luma.gl": 1061,
+    "vitejs/vite": 17,
+    "vuejs/core": 45,
+    "vueuse/vueuse": 9
+  },
+  "stoppedEarly": null,
+  "version": 1
+}
